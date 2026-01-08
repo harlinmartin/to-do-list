@@ -1,0 +1,12 @@
+body{
+    background-color: lightgray;
+}
+
+.completed{
+    text-decoration: line-through;
+    color: red;
+}
+.selected {
+    background-color: lightblue;
+    cursor: pointer;
+}
